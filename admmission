@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admission Form</title>
+</head>
+<body>
+
+    <h2>Student Admission Form</h2>
+    <form action="/submit_admission" method="POST">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label>First Name: <input type="text" name="first_name" required></label><br><br>
+            <label>Last Name: <input type="text" name="last_name" required></label><br><br>
+            <label>Date of Birth: <input type="date" name="dob"></label><br><br>
+            <label>Gender: 
+                <input type="radio" name="gender" value="male"> Male
+                <input type="radio" name="gender" value="female"> Female
+            </label><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Contact Details</legend>
+            <label>Email: <input type="email" name="email" required></label><br><br>
+            <label>Phone: <input type="tel" name="phone" pattern="[0-9]{10}"></label><br><br>
+            <label>Address: <textarea name="address"></textarea></label><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Course Selection</legend>
+            <label>Course: 
+                <select name="course">
+                    <option value="cs">Computer Science</option>
+                    <option value="eng">Engineering</option>
+                </select>
+            </label><br><br>
+        </fieldset>
+
+        <input type="submit" value="Submit Application">
+    </form>
+</body>
+</html>
